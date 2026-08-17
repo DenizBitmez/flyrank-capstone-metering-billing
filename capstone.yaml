@@ -1,0 +1,12 @@
+name: flyrank-capstone-metering-billing
+version: 1.0.0
+run: npm start
+seed: npm run seed
+test: npm test
+base_url: http://localhost:3000
+
+endpoints:
+  meter: /api/v1/meter
+  usage: /api/v1/usage
+  checkout: /api/v1/checkout/session
+  webhook: /webhooks/stripe
